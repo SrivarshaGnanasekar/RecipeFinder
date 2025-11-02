@@ -51,7 +51,7 @@ export default function MyRecipes() {
   return (
     <div className="recipe-bg min-vh-100 py-5">
       <div className="container">
-        <h2 className="text-black mb-4 text-center fw-bold">🍳 My Uploaded Recipes</h2>
+        <h2 className="text-black mb-4 text-center fw-bold">🍳  User Uploaded Recipes</h2>
 
         {recipes.length === 0 ? (
           <p className="text-white text-center fs-5 bg-dark bg-opacity-75 p-3 rounded-3">

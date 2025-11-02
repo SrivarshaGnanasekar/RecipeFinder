@@ -22,7 +22,6 @@ async function start() {
     console.log('favRoutes:', typeof favRoutes);
     console.log('reviewRoutes:', typeof reviewRoutes);
     console.log('userRecipes:', typeof userRecipes);
-
     await mongoose.connect(process.env.MONGO_URI);
     console.log('Connected to MongoDB');
     app.use('/api/auth', authRoutes);
